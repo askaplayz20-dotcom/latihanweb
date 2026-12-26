@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POCO Store - Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="halamanutama.html" class="logo">POCO</a>
+        <nav>
+            <ul>
+                <li><a href="halamanutama.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="checkout.html" class="active">Checkout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2 class="section-title">Form <span>Checkout</span></h2>
+
+            <div class="checkout-container">
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="produk-pilih">Pilih Smartphone</label>
+                        <select id="produk-pilih" name="produk" required>
+                            <option value="poco-x6-pro">POCO X6 Pro 5G - Rp 4.999.000</option>
+                            <option value="poco-f8-pro" selected>POCO F8 Pro - Rp 9.999.000</option>
+                            <option value="poco-m6-pro">POCO M6 Pro - Rp 2.799.000</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="warna">Warna</label>
+                            <select id="warna" name="warna">
+                                <option value="yellow">POCO Yellow (Kuning)</option>
+                                <option value="black">Carbon Black (Hitam)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="jumlah">Jumlah</label>
+                            <input type="number" id="jumlah" name="jumlah" value="1" min="1" max="5" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap..." required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telepon">Nomor WhatsApp</label>
+                            <input type="tel" id="telepon" name="telepon" placeholder="0812xxxxxxxx" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="alamat">Alamat Pengiriman</label>
+                        <textarea id="alamat" name="alamat" rows="3" placeholder="Alamat lengkap pengiriman..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pembayaran">Metode Pembayaran</label>
+                        <select id="pembayaran" name="pembayaran">
+                            <option value="va">Transfer Bank / Virtual Account</option>
+                            <option value="ewallet">E-Wallet (QRIS / GoPay / DANA)</option>
+                            <option value="cod">Bayar di Tempat (COD)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Buat Pesanan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <span>POCO</span> Store Concept.</p>
+    </footer>
+
+</body>
+</html>
